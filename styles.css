@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    font-family: sans-serif;
+}
+
+.post {
+    width: 90%;
+    max-width: 470px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    color: #000;
+}
+
+.post-header {
+    display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background: white;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    margin-right: 10px;
+}
+
+.titulo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+h1 {
+    font-size: 14px;
+    margin: 0;
+    font-weight: bold;
+    color:#000;
+}
+
+.usuario {
+    font-size: 12px;
+    color: #555;
+}
+
+.menu {
+    font-size: 22px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+h2 {
+    margin: 0;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    font-size: 24px;
+    padding: 12px;
+}
+
+.actions .save {
+    margin-left: auto;
+}
+
+.decription {
+    padding: 0 12px 12px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.likes {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
